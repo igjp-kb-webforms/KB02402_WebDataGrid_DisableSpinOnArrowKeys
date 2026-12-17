@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.28307.1022
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DisabledSpinOnArrowKeys", "DisabledSpinOnArrowKeys\DisabledSpinOnArrowKeys.csproj", "{499786A1-A89A-45B1-9D9C-EF350A2DA5EA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{499786A1-A89A-45B1-9D9C-EF350A2DA5EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{499786A1-A89A-45B1-9D9C-EF350A2DA5EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{499786A1-A89A-45B1-9D9C-EF350A2DA5EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{499786A1-A89A-45B1-9D9C-EF350A2DA5EA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {44C318A4-4179-43F4-A6D7-6386F78438BD}
+	EndGlobalSection
+EndGlobal
